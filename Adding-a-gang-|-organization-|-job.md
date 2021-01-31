@@ -40,7 +40,7 @@ This array is composed of multiple arrays which are used by the script. The stru
 In order to add a new job to the script, you must add after the last sub-arrays right curly bracket a comma then paste under it a new sub-array without the comma at the end of it.
 
 Then change : 
-* **gangname** => set it to the jobname of the gang, org, job that you want. ** It must be the same as the jobname defined in the table jobs inside your DB **
+* **gangname** => set it to the jobname of the gang, org, job that you want. **It must be the same as the jobname defined in the table jobs inside your DB**
 * **Name** => set it as you please, just mind to keep the double quotation marks.
 
 If I wanted to add for example the job called **banker** and call it **Cool bankers** the array would look like : 
